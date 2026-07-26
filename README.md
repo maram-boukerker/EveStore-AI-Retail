@@ -75,7 +75,7 @@ EveStore aims to redefine the online fashion shopping experience by integrating 
 
 ## 📊 Admin Dashboard
 
-![](./screenshots/dashboard.png)
+![](./screenshots/dashbord.png)
 
 ---
 
