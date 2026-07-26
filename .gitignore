@@ -41,3 +41,5 @@ frontend/dist-ops-desktop
 backend/public/uploads/
 backend/storage/invoices/
 frontend/build-store/
+frontend/build-store/
+backend/*.dump
