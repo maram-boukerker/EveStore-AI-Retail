@@ -61,7 +61,7 @@ EveStore aims to redefine the online fashion shopping experience by integrating 
 
 | AI Try-On | Dressing Room |
 |-----------|---------------|
-| ![](./screenshots/AItryON.png) | ![](./screenshots/dressingroom.png) |
+| ![](./screenshots/AItryOn.png) | ![](./screenshots/dressingroom.png) |
 
 ---
 
