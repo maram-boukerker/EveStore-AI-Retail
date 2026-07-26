@@ -1,0 +1,76 @@
+/* PWA install prompt + storefront safe-area shell tweaks */
+
+.app-shell--store-pwa {
+  min-height: 100dvh;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.pwa-install {
+  position: fixed;
+  left: max(12px, env(safe-area-inset-left));
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  z-index: 9500;
+  pointer-events: none;
+}
+
+.pwa-install__inner {
+  pointer-events: auto;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #8b0000, #6f0004);
+  color: #f7efeb;
+  box-shadow: 0 12px 32px rgba(79, 0, 2, 0.28);
+  border: 1px solid rgba(255, 249, 248, 0.15);
+}
+
+.pwa-install__title {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.pwa-install__text {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: rgba(247, 239, 235, 0.92);
+}
+
+.pwa-install__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.65rem;
+}
+
+.pwa-install__btn {
+  min-height: 40px;
+  padding: 0 0.9rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pwa-install__btn--primary {
+  background: #f7efeb;
+  color: #6f0004;
+}
+
+.pwa-install__btn--ghost {
+  background: transparent;
+  color: #f7efeb;
+  border-color: rgba(247, 239, 235, 0.35);
+}
+
+@media (max-width: 760px) {
+  .pwa-install {
+    bottom: max(72px, calc(12px + env(safe-area-inset-bottom)));
+  }
+}

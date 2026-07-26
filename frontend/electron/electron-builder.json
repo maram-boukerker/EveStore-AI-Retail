@@ -1,0 +1,29 @@
+{
+  "extends": null,
+  "appId": "dz.evestore.ops",
+  "productName": "Eve Ops",
+  "directories": {
+    "output": "dist-ops-desktop",
+    "buildResources": "electron/assets"
+  },
+  "files": [
+    "electron/main.js",
+    "electron/preload.js",
+    "electron/server.js",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "build-ops",
+      "to": "build-ops"
+    }
+  ],
+  "mac": {
+    "icon": "electron/assets/icon.icns",
+    "category": "public.app-category.business",
+    "target": [
+      "dmg"
+    ],
+    "artifactName": "Eve-Ops-${version}-${arch}.${ext}"
+  }
+}

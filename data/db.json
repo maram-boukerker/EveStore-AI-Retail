@@ -1,0 +1,596 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "fur jacket",
+      "price": 4500,
+      "categoryId": 6,
+      "image": "/images/fourure.jpg",
+      "images": [
+        "/images/fourure.jpg",
+        "/images/fur.jpg"
+      ],
+      "collectionIds": [
+        5
+      ],
+      "colors": [
+        "brown",
+        "beige"
+      ],
+      "description": "Soft faux-fur jacket with a cropped elegant fit, warm lining, and a polished evening silhouette.",
+      "reviews": [
+        {
+          "id": 1,
+          "username": "Lina B.",
+          "userAvatar": "/images/gigi.jpg",
+          "rating": 5,
+          "comment": "So soft and elegant. I wore it to dinner and got many compliments.",
+          "image": "/images/fur.jpg",
+          "createdAt": "2026-02-20"
+        },
+        {
+          "id": 2,
+          "username": "Nour K.",
+          "userAvatar": "/images/red crop.jpg",
+          "rating": 4,
+          "comment": "Beautiful quality and warm enough for winter evenings.",
+          "createdAt": "2026-02-23"
+        },
+        {
+          "id": 3,
+          "username": "Ines R.",
+          "userAvatar": "/images/fourure.jpg",
+          "rating": 5,
+          "comment": "Looks luxurious in person. The fit is perfect on the shoulders.",
+          "image": "/images/fourure.jpg",
+          "createdAt": "2026-03-01"
+        }
+      ],
+      "careInstructions": "Dry clean only. Store in a cool, dry place.",
+      "shippingInfo": "Free shipping in orders over 20000 DA. Standard delivery in 3-5 business days.",
+      "returnInfo": "Returns accepted within 7 days for unworn items with original tags.",
+      "arLevel": "none",
+      "has3D": false,
+      "hasAiTryOn": false,
+      "realtimeMode": "none",
+      "aiTryOnEnabled": false,
+      "aiTryOnProvider": "",
+      "aiTryOnEndpoint": "",
+      "immersiveEnabled": false,
+      "model3dUrl": "",
+      "arEmbedUrl": "",
+      "virtualTryOnEmbedUrl": ""
+    },
+    {
+      "id": "2",
+      "title": "leather jacket",
+      "price": 6000,
+      "categoryId": 6,
+      "image": "/images/leather jacket.jpg.jpg",
+      "images": [
+        "/images/leather jacket.jpg.jpg",
+        "/images/leather jacket.jpg"
+      ],
+      "collectionIds": [
+        4
+      ],
+      "colors": [
+        "brown",
+        "black"
+      ],
+      "description": "Structured leather jacket with clean tailoring and a confident corporate edge.",
+      "reviews": [
+        {
+          "id": 1,
+          "username": "Yasmine A.",
+          "userAvatar": "/images/dress.jpg",
+          "rating": 5,
+          "comment": "Strong tailoring and very classy. Perfect with black boots.",
+          "createdAt": "2026-02-21"
+        },
+        {
+          "id": 2,
+          "username": "Meriem T.",
+          "userAvatar": "/images/leather suit.jpg",
+          "rating": 4,
+          "comment": "Love the structure. A little fitted, but still very comfortable.",
+          "image": "/images/leather jacket.jpg.jpg",
+          "createdAt": "2026-02-26"
+        },
+        {
+          "id": 3,
+          "username": "Sara M.",
+          "userAvatar": "/images/cardigan.jpg",
+          "rating": 5,
+          "comment": "Exactly the kind of timeless jacket I wanted.",
+          "createdAt": "2026-03-02"
+        }
+      ],
+      "careInstructions": "Dry clean only. Store in a cool, dry place.",
+      "shippingInfo": "Free shipping in orders over 20000 DA. Standard delivery in 3-5 business days.",
+      "returnInfo": "Returns accepted within 7 days for unworn items with original tags.",
+      "arLevel": "none",
+      "has3D": false,
+      "hasAiTryOn": false,
+      "realtimeMode": "none",
+      "aiTryOnEnabled": false,
+      "aiTryOnProvider": "",
+      "aiTryOnEndpoint": "",
+      "immersiveEnabled": false,
+      "model3dUrl": "",
+      "arEmbedUrl": "",
+      "virtualTryOnEmbedUrl": ""
+    },
+    {
+      "id": "3",
+      "title": "leather suit",
+      "price": 7500,
+      "categoryId": 8,
+      "image": "/images/leather suit.jpg",
+      "images": [
+        "/images/leather suit.jpg",
+        "/images/leather.jpg"
+      ],
+      "collectionIds": [
+        4
+      ],
+      "colors": [
+        "burgundy"
+      ],
+      "description": "Two-piece leather suit in deep burgundy, designed for statement occasions.",
+      "reviews": [
+        {
+          "id": 1,
+          "username": "Sara M.",
+          "userAvatar": "/images/cardigan.jpg",
+          "rating": 5,
+          "comment": "Statement piece. The burgundy tone is absolutely stunning.",
+          "image": "/images/leather suit.jpg",
+          "createdAt": "2026-02-25"
+        },
+        {
+          "id": 2,
+          "username": "Nour K.",
+          "userAvatar": "/images/red crop.jpg",
+          "rating": 4,
+          "comment": "Very chic and bold. Great for events and evening styling.",
+          "createdAt": "2026-02-28"
+        },
+        {
+          "id": 3,
+          "username": "Lina B.",
+          "userAvatar": "/images/gigi.jpg",
+          "rating": 5,
+          "comment": "Fits beautifully and looks expensive.",
+          "createdAt": "2026-03-03"
+        }
+      ],
+      "careInstructions": "Dry clean only. Store in a cool, dry place.",
+      "shippingInfo": "Free shipping in orders over 20000 DA. Standard delivery in 3-5 business days.",
+      "returnInfo": "Returns accepted within 7 days for unworn items with original tags.",
+      "arLevel": "none",
+      "has3D": false,
+      "hasAiTryOn": false,
+      "realtimeMode": "none",
+      "aiTryOnEnabled": false,
+      "aiTryOnProvider": "",
+      "aiTryOnEndpoint": "",
+      "immersiveEnabled": false,
+      "model3dUrl": "",
+      "arEmbedUrl": "",
+      "virtualTryOnEmbedUrl": ""
+    },
+    {
+      "id": "4",
+      "title": "it dress",
+      "price": 6000,
+      "categoryId": 1,
+      "image": "/images/dress.jpg",
+      "images": [
+        "/images/dress.jpg"
+      ],
+      "collectionIds": [
+        5
+      ],
+      "colors": [
+        "beige",
+        "cream"
+      ],
+      "description": "Romantic mini dress with feminine lines and lightweight movement.",
+      "reviews": [
+        {
+          "id": 1772815744242,
+          "username": "Maram Boukerker",
+          "userAvatar": "/images/user.jpg",
+          "rating": 5,
+          "comment": "love it!",
+          "createdAt": "2026-03-06T16:49:04.242Z"
+        },
+        {
+          "id": 1,
+          "username": "Lina B.",
+          "userAvatar": "/images/gigi.jpg",
+          "rating": 4,
+          "comment": "Very flattering silhouette and easy to style for day or night.",
+          "createdAt": "2026-02-19"
+        },
+        {
+          "id": 2,
+          "username": "Ines R.",
+          "userAvatar": "/images/fourure.jpg",
+          "rating": 5,
+          "comment": "Light and feminine, perfect for spring.",
+          "image": "/images/dress.jpg",
+          "createdAt": "2026-02-27"
+        },
+        {
+          "id": 3,
+          "username": "Yasmine A.",
+          "userAvatar": "/images/dress.jpg",
+          "rating": 4,
+          "comment": "Pretty texture and nice movement when walking.",
+          "createdAt": "2026-03-03"
+        }
+      ],
+      "careInstructions": "Dry clean only. Store in a cool, dry place.",
+      "shippingInfo": "Free shipping in orders over 20000 DA. Standard delivery in 3-5 business days.",
+      "returnInfo": "Returns accepted within 7 days for unworn items with original tags.",
+      "arLevel": "none",
+      "has3D": false,
+      "hasAiTryOn": false,
+      "realtimeMode": "none",
+      "aiTryOnEnabled": false,
+      "aiTryOnProvider": "",
+      "aiTryOnEndpoint": "",
+      "immersiveEnabled": false,
+      "model3dUrl": "",
+      "arEmbedUrl": "",
+      "virtualTryOnEmbedUrl": ""
+    },
+    {
+      "id": "5",
+      "title": "tight croptop",
+      "price": 6000,
+      "categoryId": 5,
+      "image": "/images/red crop.jpg",
+      "images": [
+        "/images/red crop.jpg"
+      ],
+      "collectionIds": [
+        1,
+        2
+      ],
+      "colors": [
+        "red"
+      ],
+      "description": "Body-hugging crop top in vivid red, crafted to elevate minimalist looks.",
+      "reviews": [
+        {
+          "id": 1,
+          "username": "Yasmine A.",
+          "userAvatar": "/images/dress.jpg",
+          "rating": 5,
+          "comment": "The red shade is gorgeous and the fabric feels premium.",
+          "image": "/images/red crop.jpg",
+          "createdAt": "2026-02-24"
+        },
+        {
+          "id": 2,
+          "username": "Meriem T.",
+          "userAvatar": "/images/leather suit.jpg",
+          "rating": 4,
+          "comment": "Snatched fit and very stylish with high-waist pants.",
+          "createdAt": "2026-02-28"
+        },
+        {
+          "id": 3,
+          "username": "Sara M.",
+          "userAvatar": "/images/cardigan.jpg",
+          "rating": 5,
+          "comment": "A must-have piece. Looks exactly like the pictures.",
+          "createdAt": "2026-03-04"
+        }
+      ],
+      "careInstructions": "Dry clean only. Store in a cool, dry place.",
+      "shippingInfo": "Free shipping in orders over 20000 DA. Standard delivery in 3-5 business days.",
+      "returnInfo": "Returns accepted within 7 days for unworn items with original tags.",
+      "arLevel": "none",
+      "has3D": false,
+      "hasAiTryOn": false,
+      "realtimeMode": "none",
+      "aiTryOnEnabled": false,
+      "aiTryOnProvider": "",
+      "aiTryOnEndpoint": "",
+      "immersiveEnabled": false,
+      "model3dUrl": "",
+      "arEmbedUrl": "",
+      "virtualTryOnEmbedUrl": ""
+    },
+    {
+      "id": "6",
+      "title": "french beret",
+      "price": 2500,
+      "categoryId": 2,
+      "image": "/images/Screenshot 2026-02-13 at 8.29.33 AM.png.jpg",
+      "images": [
+        "/images/Screenshot 2026-02-13 at 8.29.33 AM.png.jpg"
+      ],
+      "collectionIds": [
+        4
+      ],
+      "colors": [
+        "black"
+      ],
+      "description": "Classic French beret with a refined shape for timeless Parisian styling.",
+      "reviews": [
+        {
+          "id": 1,
+          "username": "Sara M.",
+          "userAvatar": "/images/cardigan.jpg",
+          "rating": 4,
+          "comment": "Elegant and simple. Gives instant Parisian vibe.",
+          "createdAt": "2026-02-18"
+        },
+        {
+          "id": 2,
+          "username": "Lina B.",
+          "userAvatar": "/images/gigi.jpg",
+          "rating": 5,
+          "comment": "Loved it with my coat and boots. Quality is nice.",
+          "image": "/images/Screenshot 2026-02-13 at 8.29.33 AM.png.jpg",
+          "createdAt": "2026-02-23"
+        },
+        {
+          "id": 3,
+          "username": "Nour K.",
+          "userAvatar": "/images/red crop.jpg",
+          "rating": 4,
+          "comment": "Classic accessory. Very easy to style.",
+          "createdAt": "2026-03-01"
+        }
+      ],
+      "careInstructions": "Dry clean only. Store in a cool, dry place.",
+      "shippingInfo": "Free shipping in orders over 20000 DA. Standard delivery in 3-5 business days.",
+      "returnInfo": "Returns accepted within 7 days for unworn items with original tags.",
+      "arLevel": "none",
+      "has3D": false,
+      "hasAiTryOn": false,
+      "realtimeMode": "none",
+      "aiTryOnEnabled": false,
+      "aiTryOnProvider": "",
+      "aiTryOnEndpoint": "",
+      "immersiveEnabled": false,
+      "model3dUrl": "",
+      "arEmbedUrl": "",
+      "virtualTryOnEmbedUrl": ""
+    },
+    {
+      "id": "7",
+      "title": "coquette cardigan",
+      "price": 7000,
+      "categoryId": 5,
+      "image": "/images/cardigan.jpg",
+      "images": [
+        "/images/cardigan.jpg"
+      ],
+      "collectionIds": [
+        1
+      ],
+      "colors": [
+        "cream",
+        "white"
+      ],
+      "description": "Soft knit cardigan with delicate coquette details and a polished day-to-evening feel.",
+      "reviews": [
+        {
+          "id": 1,
+          "username": "Lina B.",
+          "userAvatar": "/images/gigi.jpg",
+          "rating": 5,
+          "comment": "My favorite cardigan this season. Soft and very feminine.",
+          "createdAt": "2026-02-27"
+        },
+        {
+          "id": 2,
+          "username": "Ines R.",
+          "userAvatar": "/images/fourure.jpg",
+          "rating": 5,
+          "comment": "Looks polished and cozy at the same time.",
+          "image": "/images/cardigan.jpg",
+          "createdAt": "2026-03-02"
+        },
+        {
+          "id": 3,
+          "username": "Meriem T.",
+          "userAvatar": "/images/leather suit.jpg",
+          "rating": 4,
+          "comment": "Great quality knit and beautiful neutral color.",
+          "createdAt": "2026-03-04"
+        }
+      ],
+      "careInstructions": "Dry clean only. Store in a cool, dry place.",
+      "shippingInfo": "Free shipping in orders over 20000 DA. Standard delivery in 3-5 business days.",
+      "returnInfo": "Returns accepted within 7 days for unworn items with original tags.",
+      "arLevel": "none",
+      "has3D": false,
+      "hasAiTryOn": false,
+      "realtimeMode": "none",
+      "aiTryOnEnabled": false,
+      "aiTryOnProvider": "",
+      "aiTryOnEndpoint": "",
+      "immersiveEnabled": false,
+      "model3dUrl": "",
+      "arEmbedUrl": "",
+      "virtualTryOnEmbedUrl": ""
+    },
+    {
+      "id": "8",
+      "title": "eye glasses",
+      "price": 4800,
+      "categoryId": 2,
+      "image": "/images/glasses.jpg",
+      "images": [
+        "/images/glasses.jpg",
+        "/images/glasses2.jpg",
+        "/images/glasses3.jpg",
+        "/images/glasses4.jpg"
+      ],
+      "collectionIds": [
+        1,
+        4
+      ],
+      "colors": [
+        "black",
+        "brown"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "description": "Refined cat-eye eye glasses with lightweight acetate frames, polished temples, and a balanced fit designed for everyday wear.",
+      "reviews": [
+        {
+          "id": 1,
+          "username": "Sara M.",
+          "userAvatar": "/images/cardigan.jpg",
+          "rating": 5,
+          "comment": "Lightweight and elegant. The virtual try-on made choosing the frame shape much easier.",
+          "image": "/images/glasses2.jpg",
+          "createdAt": "2026-03-05"
+        },
+        {
+          "id": 2,
+          "username": "Yasmine A.",
+          "userAvatar": "/images/dress.jpg",
+          "rating": 4,
+          "comment": "Beautiful finish and comfortable on the bridge. They feel polished without being heavy.",
+          "createdAt": "2026-03-08"
+        },
+        {
+          "id": 3,
+          "username": "Lina B.",
+          "userAvatar": "/images/gigi.jpg",
+          "rating": 5,
+          "comment": "The 3D preview is a great touch and the frame color looks exactly like the photos.",
+          "createdAt": "2026-03-10"
+        }
+      ],
+      "careInstructions": "Clean with a soft microfiber cloth. Store in the protective case and avoid abrasive surfaces.",
+      "shippingInfo": "Free shipping in orders over 20000 DA. Standard delivery in 2-4 business days for accessories.",
+      "returnInfo": "Returns accepted within 7 days for unworn items with original packaging and lens film intact.",
+      "arLevel": "advanced",
+      "has3D": true,
+      "hasAiTryOn": true,
+      "realtimeMode": "virtual_try_on",
+      "aiTryOnEnabled": true,
+      "aiTryOnProvider": "Gemini",
+      "aiTryOnEndpoint": "/api/ai-try-on",
+      "immersiveEnabled": true,
+      "model3dUrl": "/images/glasses3d.glb",
+      "arEmbedUrl": "https://mywebar.com/pi/879765",
+      "virtualTryOnEmbedUrl": "https://mywebar.com/pi/879765",
+      "immersiveType": "eyewear",
+      "immersiveProvider": "MyWebAR"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "title": "dresses",
+      "image": "/images/gigi.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Accessories",
+      "image": "/images/Screenshot 2026-02-13 at 12.16.50 AM.png.jpg"
+    },
+    {
+      "id": "3",
+      "title": "shoes",
+      "image": "/images/shoes.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Bags",
+      "image": "/images/bagcat.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Tops",
+      "image": "/images/topscat.jpg"
+    },
+    {
+      "id": "6",
+      "title": "jackets",
+      "image": "/images/jacketcat.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Suits",
+      "image": "/images/suitcat.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Jeans",
+      "image": "/images/jeanscategory.jpg"
+    }
+  ],
+  "collections": [
+    {
+      "id": "1",
+      "title": "Spring Collection",
+      "image": "/images/spring2.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Valentine Collection",
+      "image": "/images/valentine3.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Eid Collection",
+      "image": "/images/eid1.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Corprate Girl Collection",
+      "image": "/images/corprate.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Soiree Collection",
+      "image": "/images/soiree.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Lina B.",
+      "avatar": "/images/gigi.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Sara M.",
+      "avatar": "/images/cardigan.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Yasmine A.",
+      "avatar": "/images/dress.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Nour K.",
+      "avatar": "/images/red crop.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Meriem T.",
+      "avatar": "/images/leather suit.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Ines R.",
+      "avatar": "/images/fourure.jpg"
+    }
+  ]
+}

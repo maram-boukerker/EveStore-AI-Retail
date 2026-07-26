@@ -1,0 +1,67 @@
+{
+  "name": "evestore",
+  "version": "0.1.0",
+  "description": "Eve Ops desktop and web frontend workspace.",
+  "author": "EveStore Team",
+  "main": "electron/main.js",
+  "private": true,
+  "proxy": "http://localhost:5000",
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.13.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^6.30.3",
+    "react-scripts": "5.0.1",
+    "recharts": "^3.8.0",
+    "serve-handler": "^6.1.6",
+    "three": "^0.182.0",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "start:store": "REACT_APP_ENTRY=store PORT=3000 react-scripts start",
+    "start:ops": "REACT_APP_ENTRY=ops PORT=3001 react-scripts start",
+    "start:ops:desktop": "BROWSER=none CI=true REACT_APP_ENTRY=ops PORT=4310 react-scripts start",
+    "electron:dev": "ELECTRON_START_URL=http://localhost:4310 electron ./electron/main.js",
+    "dev:ops:desktop": "concurrently -k -s first \"npm:start:ops:desktop\" \"npm:electron:dev:wait\"",
+    "electron:dev:wait": "wait-on tcp:4310 && npm run electron:dev",
+    "build:ops:desktop": "node ./electron/ensureBackendUrl.js && REACT_APP_ENTRY=ops BUILD_PATH=build-ops react-scripts build",
+    "package:ops:dir": "node ./electron/ensureIcon.js && npm run build:ops:desktop && electron-builder --config electron/electron-builder.json --dir",
+    "package:ops:mac": "node ./electron/ensureIcon.js && npm run build:ops:desktop && electron-builder --config electron/electron-builder.json --mac",
+    "build": "react-scripts build",
+    "build:store": "REACT_APP_ENTRY=store BUILD_PATH=build-store react-scripts build",
+    "build:ops": "REACT_APP_ENTRY=ops BUILD_PATH=build-ops react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "concurrently": "^9.2.1",
+    "electron": "^39.8.9",
+    "electron-builder": "^26.0.12",
+    "wait-on": "^8.0.5"
+  }
+}
