@@ -40,3 +40,4 @@ frontend/dist-ops-desktop
 # Local/generated uploads
 backend/public/uploads/
 backend/storage/invoices/
+frontend/build-store/
